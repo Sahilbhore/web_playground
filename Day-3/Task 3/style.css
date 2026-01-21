@@ -1,0 +1,34 @@
+/* Demonstrating specificity and inheritance */
+
+/* Element selector (lowest specificity) */
+p {
+  color: blue; /* All <p> text will be blue */
+}
+
+/* Class selector (higher specificity than element) */
+.note {
+  color: green; /* Overrides element selector for <p class="note"> */
+}
+
+/* ID selector (highest specificity among these) */
+#intro {
+  color: red; /* Overrides both element and class selectors */
+}
+
+/* Inline styles (if added in HTML) would override all of the above */
+
+/* Box model demonstration */
+.container {
+  width: 400px;
+  padding: 100px; /* Space inside the box */
+  border: 10px solid black; /* Border around the box */
+  margin: 10px; /* Space outside the box */
+  background-color: lightgray;
+}
+
+/* Button styling to show inheritance */
+button {
+  font-size: 16px; /* Inherited by text inside button */
+  padding: 10px;
+  border: 2px solid blue;
+}

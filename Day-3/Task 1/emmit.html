@@ -1,0 +1,104 @@
+<!--Basic Eelements-->
+<!--Before -->
+div
+<!--After-->
+<div></div>
+
+<!--Before-->
+h1
+<!--After-->
+<h1></h1>
+
+<!--Before-->
+p
+<!--After-->
+<p></p>
+
+<!--Child: >-->
+<!--Before-->
+nav>ul>li
+<!--After-->
+<nav>
+  <ul>
+    <li></li>
+  </ul>
+</nav>
+
+<!--Multiplication-->
+<!--Before-->
+ul>li*5
+<!--After-->
+<ul>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+</ul>
+
+<!--Link-->
+<!--Before-->
+a:link
+<!--After-->
+<a href="http://"></a>
+
+<!--ID and CLASS attributes-->
+<!--Before-->
+#header
+<!--After-->
+<div id="header"></div>
+
+<!--Before-->
+.title
+<!--After-->
+<div class="title"></div>
+
+<!--Before-->
+form#search.wide
+<!--After-->
+<form action="" id="search" class="wide"></form>
+
+<!--Text-->
+<!--Before-->
+p{Hello Sahil}
+<!--After-->
+<p>Hello Sahil</p>
+
+<!--Numbering-->
+<!--Before-->
+ul>li.item$*4
+<!--After-->
+<ul>
+  <li class="item1"></li>
+  <li class="item2"></li>
+  <li class="item3"></li>
+  <li class="item4"></li>
+</ul>
+
+<!--Grouping-->
+<!--Before-->
+(main>article>h2{Title}+p{Content})+aside
+<!--After-->
+<main>
+  <article>
+    <h2>Title</h2>
+    <p>Content</p>
+  </article>
+</main>
+<aside></aside>
+
+<!--Before-->
+div>(header>ul>li*2>a)+footer>p
+<!--After-->
+<div>
+  <header>
+    <ul>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+    </ul>
+  </header>
+  <footer>
+    <p></p>
+  </footer>
+</div>
